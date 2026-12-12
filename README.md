@@ -1,4 +1,4 @@
-# ML-Math-Basics-OOPS
+# ML-Math-Basics-OOPS.
 
 A structured collection of Jupyter Notebooks and practice datasets covering foundational **Python programming**, **Object-Oriented Programming (OOPS)**, **Data Analysis & Visualization**, and core **Mathematics for Machine Learning** (Linear Algebra, Calculus, Probability, and Statistics).
 
